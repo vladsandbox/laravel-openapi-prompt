@@ -1,0 +1,15 @@
+
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/secrets/prod/prod.decrypt.private.php
+/public/bundles/
+/var/
+/vendor/
+.idea
+.env
+mysql
+/app/public/uploads/*
+.claudeignore
+.claude
+php-cs-fixer.*
